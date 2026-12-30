@@ -5,7 +5,8 @@ def add_task(tasks, title):
         "title": title,
         "completed": False
     }
-
+//python code
+//title
     tasks.append(task)
     print("Task added successfully!")
 
@@ -31,7 +32,7 @@ def complete_task(tasks, task_id):
             return
 
     print("Task not found!")
-
+//Task not found 
 
 def delete_task(tasks, task_id):
     for task in tasks:
