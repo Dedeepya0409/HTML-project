@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Team Project</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f4f8;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: #24292e;
+            color: white;
+            padding: 25px;
+        }
+
+        main {
+            padding: 50px 20px;
+        }
+
+        h1 {
+            color: #6c63ff;
+        }
+
+        button {
+            background: #6c63ff;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #5148d8;
+        }
+
+        footer {
+            background: #24292e;
+            color: white;
+            padding: 15px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Our Team Project</h2>
+        <p>Working Together on GitHub</p>
+    </header>
+
+    <main>
+        <h1>Welcome to Our Project!</h1>
+
+        <p>This website is developed through GitHub collaboration.</p>
+
+        <h3>Team Members</h3>
+        <p>Manasa - HTML Developer</p>
+
+        <button onclick="showMessage()">Click Me</button>
+
+        <p id="message"></p>
+    </main>
+
+    <footer>
+        <p>© 2026 Our Team Project</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").innerHTML =
+                "Hello! Welcome to our team project.";
+        }
+    </script>
+
+</body>
+</html>
